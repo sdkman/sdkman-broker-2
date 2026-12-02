@@ -1,7 +1,7 @@
 [versions]
 # Plugins
 kotlin = "2.4.21"
-axion-release-plugin = "1.21.4"
+axion-release-plugin = "1.21.5"
 jib-plugin = "3.5.4"
 ktlint-plugin = "14.2.0"
 # Pinned to detekt 1.x; 2.x is alpha-only and breaks the custom detekt-rules NullabilityRuleSet.
