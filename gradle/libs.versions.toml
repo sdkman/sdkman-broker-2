@@ -21,7 +21,7 @@ logback = "1.6.8"
 kotest = "6.2.7"
 testcontainers = "1.21.4"
 mockk = "1.14.13"
-flyway = "13.14.0"
+flyway = "13.15.0"
 
 # Detekt rules
 detekt-rules = "1.1.0"
