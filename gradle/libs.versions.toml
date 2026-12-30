@@ -18,7 +18,7 @@ typesafe-config = "1.4.10"
 logback = "1.6.10"
 
 # Test
-kotest = "6.2.7"
+kotest = "6.3.0"
 testcontainers = "1.21.4"
 mockk = "1.14.13"
 flyway = "13.15.0"
